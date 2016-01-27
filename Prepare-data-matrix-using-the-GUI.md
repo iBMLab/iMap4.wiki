@@ -4,13 +4,13 @@ The following example is based on a subset of participants from
 Bovet, J., Lao, J., & Caldara, R., & Raymond, M. (2016). Mapping females' bodily features of attractiveness. _Scientific Reports, 6,_ 18551; doi: 10.1038/srep18551
 
 go to folder ./Data_Sample_with_codes/Data_sample_DEMO, and click **Create Fixation Matrix** on the Main window to start:  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%284%29.PNG" alt="iMap4 GUI1" />
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%285%29.PNG" alt="iMap4 GUI1" />
 
 
 ***
 ### Import data
 Click **import data** to import one or multiple files.  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%284%29.PNG" alt="iMap4 GUI2" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%286%29.PNG" alt="iMap4 GUI2" />  
 
 1. One file  
 You can import either text files (.txt) or Matlab files (.mat)
@@ -24,5 +24,5 @@ You can import multiple files having the same number and type of columns. Moreov
 
 *Please note: To be able to proceed to next steps, it is mandatory to have at least Five columns in the file that refer to: Subject, Trial, horizontal fixation location X, vertical fixation location Y and the fixation Duration. Moreover, Trial index should be unique within a subject (i.e., all trails are represented by different number even they are not belonging to the same condition).*
 
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%284%29.PNG" alt="iMap4 GUI3" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%287%29.PNG" alt="iMap4 GUI3" />  
 When you import one or multiple file(s), a pop-up window will ask you if **Subject** information is included in the selected file(s). If you answer **no**, a pop-up will appear for you to define subject manually. You need to select the files corresponding to the same subject by clicking on checkboxes. 
