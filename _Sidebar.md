@@ -9,6 +9,8 @@
 * [[Using the GUI (1): Import Data and label columns]]
 * [[Using the GUI (2): Parameters and Conditions]]
 * [[Using the GUI (3): Create smoothed fixation matrix]]
+* [[Using the GUI (4): Optional for preprocessing]]
+* [[Using the GUI (5): Descriptive Statistics Report]]
 
 **Example 2**
 
