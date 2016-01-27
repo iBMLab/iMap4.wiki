@@ -16,4 +16,14 @@ The parameters are mandatory to be filled before proceeding.
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2817%29.PNG" alt="iMap4 GUI13" />  
 
 ***
-### Predictors
+### Predictors  
+First specify the columns that refer to Subject, Trial, fixation X, Y and Duration.  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2818%29.PNG" alt="iMap4 GUI14" />  
+
+*i*Map4 will then ask for the predictors you would like to include in the modeling (your experiment conditions – fixed effects, and random covariance you would like to control – random effects). The selected variables will be saved in PredictorM.mat as one of the output files.  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2819%29.PNG" alt="iMap4 GUI15" />  
+*Please note: verify carefully whether you would like to treat your predictors as continuous (e.g., subjective rating) or categorical (e.g., gender). By default, the type of predictor is set to categorical if it has less than 5 levels.*  
+
+A pop-up window will appear for you to specify the fixation map type (the value on the map represents either fixation durations or fixation numbers). Moreover, you could include or exclude specific fixation (e.g., just to model the first fixation).  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2820%29.PNG" alt="iMap4 GUI16" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2821%29.PNG" alt="iMap4 GUI17" />  
