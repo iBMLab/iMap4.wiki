@@ -5,6 +5,8 @@
 * [[Installation and running the GUI]]
 
 **Example 1**
+* [[Background of Example 1]]
+* [[Using the GUI (1): Import Data]]
 
 **Example 2**
 
