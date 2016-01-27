@@ -35,6 +35,7 @@ Column name could be changed here by manual input.
 
 You can also import a .txt file with one column name on each line.  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%289%29.PNG" alt="iMap4 GUI3" />  
+
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2810%29.PNG" alt="iMap4 GUI3" />  
 
 After clicking **Continue**, a pop-up will appear for creating new predictors  
@@ -44,3 +45,4 @@ This is for the cases that user would like to create a categorical predictor fro
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2813%29.PNG" alt="iMap4 GUI3" />  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2814%29.PNG" alt="iMap4 GUI3" />  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2815%29.PNG" alt="iMap4 GUI3" />  
+Now you can proceed to the next step in the GUI: [Parameters/Conditions](https://github.com/iBMLab/iMap4/wiki/Using-the-GUI-(2):-Parameters-and-Conditions)
