@@ -8,7 +8,7 @@ go to folder ./Data_Sample_with_codes/Data_sample_DEMO, and click **Create Fixat
 
 
 ***
-### Import data
+### Import Data
 Click **import data** to import one or multiple files.  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%286%29.PNG" alt="iMap4 GUI2" />  
 
@@ -25,4 +25,22 @@ You can import multiple files having the same number and type of columns. Moreov
 *Please note: To be able to proceed to next steps, it is mandatory to have at least Five columns in the file that refer to: Subject, Trial, horizontal fixation location X, vertical fixation location Y and the fixation Duration. Moreover, Trial index should be unique within a subject (i.e., all trails are represented by different number even they are not belonging to the same condition).*
 
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%287%29.PNG" alt="iMap4 GUI3" />  
-When you import one or multiple file(s), a pop-up window will ask you if **Subject** information is included in the selected file(s). If you answer **no**, a pop-up will appear for you to define subject manually. You need to select the files corresponding to the same subject by clicking on checkboxes. 
+When you import one or multiple file(s), a pop-up window will ask you if **Subject** information is included in the selected file(s). If you answer **no**, a pop-up will appear for you to define subject manually. You need to select the files corresponding to the same subject by clicking on checkboxes.  
+
+***
+### Check Columns  
+In this step, you can rename the columns and create new predictor from existing predictors.  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%288%29.PNG" alt="iMap4 GUI3" />  
+Column name could be changed here by manual input.
+
+You can also import a .txt file with one column name on each line.  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%289%29.PNG" alt="iMap4 GUI3" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2810%29.PNG" alt="iMap4 GUI3" />  
+
+After clicking **Continue**, a pop-up will appear for creating new predictors  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2811%29.PNG" alt="iMap4 GUI3" />  
+This is for the cases that user would like to create a categorical predictor from an existing continuous predictor. For example, the following screenshots show how to transfer **Rating** into a categorical predictor **RatingCat**:  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2812%29.PNG" alt="iMap4 GUI3" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2813%29.PNG" alt="iMap4 GUI3" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2814%29.PNG" alt="iMap4 GUI3" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2815%29.PNG" alt="iMap4 GUI3" />  
