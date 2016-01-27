@@ -30,19 +30,19 @@ When you import one or multiple file(s), a pop-up window will ask you if **Subje
 ***
 ### Check Columns  
 In this step, you can rename the columns and create new predictor from existing predictors.  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%288%29.PNG" alt="iMap4 GUI3" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%288%29.PNG" alt="iMap4 GUI4" />  
 Column name could be changed here by manual input.
 
 You can also import a [.txt](https://github.com/iBMLab/iMap4/blob/master/Data_Sample_with_codes/Data_sample_DEMO/label.txt) file with one column name on each line.  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%289%29.PNG" alt="iMap4 GUI3" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%289%29.PNG" alt="iMap4 GUI5" />  
 
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2810%29.PNG" alt="iMap4 GUI3" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2810%29.PNG" alt="iMap4 GUI6" />  
 
 After clicking **Continue**, a pop-up will appear for creating new predictors  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2811%29.PNG" alt="iMap4 GUI3" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2811%29.PNG" alt="iMap4 GUI7" />  
 This is for the cases that user would like to create a categorical predictor from an existing continuous predictor. For example, the following screenshots show how to transfer **Rating** into a categorical predictor **RatingCat**:  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2812%29.PNG" alt="iMap4 GUI3" />  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2813%29.PNG" alt="iMap4 GUI3" />  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2814%29.PNG" alt="iMap4 GUI3" />  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2815%29.PNG" alt="iMap4 GUI3" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2812%29.PNG" alt="iMap4 GUI8" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2813%29.PNG" alt="iMap4 GUI9" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2814%29.PNG" alt="iMap4 GUI10" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2815%29.PNG" alt="iMap4 GUI11" />  
 Now you can proceed to the next step in the GUI: [Parameters/Conditions](https://github.com/iBMLab/iMap4/wiki/Using-the-GUI-(2):-Parameters-and-Conditions)
