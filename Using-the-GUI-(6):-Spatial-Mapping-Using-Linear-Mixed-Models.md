@@ -6,7 +6,9 @@ Then you can select your fixed effect (main and/or interaction) and random effec
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2834%29.PNG" alt="iMap4 GUI30" />  
 
 The linear formula can be further specified by clicking **Edit Formula**. In the following example the formula for the LMM is  
+
 _PixelIntensity ~ Spotlight + Position + Spotlight:Position + (fixdur|subject)_  
+
 
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2835%29.PNG" alt="iMap4 GUI31" />  
 
@@ -18,6 +20,8 @@ Moreover, you can specify the option for linear mixed model fitting. The input a
 http://www.mathworks.com/help/stats/fitlme.html  
 
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2836%29.PNG" alt="iMap4 GUI32" />  
+
+***
 
 To proceed to the modeling, click **Run Model**. A pop-up will prompt you to rename the result for saving when the modeling finishes.  
 
