@@ -6,7 +6,8 @@
 
 **Example 1**
 * [[Background of Example 1]]
-* [[Using the GUI (1): Import Data]]
+* [[Using the GUI (1): Import Data and label columns]]
+* [[Using the GUI (2): Parameters and Conditions]]
 
 **Example 2**
 
