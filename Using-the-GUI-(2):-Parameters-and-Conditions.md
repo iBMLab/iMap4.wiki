@@ -24,6 +24,7 @@ First specify the columns that refer to Subject, Trial, fixation X, Y and Durati
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2819%29.PNG" alt="iMap4 GUI15" />  
 *Please note: verify carefully whether you would like to treat your predictors as continuous (e.g., subjective rating) or categorical (e.g., gender). By default, the type of predictor is set to categorical if it has less than 5 levels.*  
 
-A pop-up window will appear for you to specify the fixation map type (the value on the map represents either fixation durations or fixation numbers). Moreover, you could include or exclude specific fixation (e.g., just to model the first fixation).  
+A pop-up window will appear for you to specify the fixation map type (the value on the map represents either fixation durations or fixation numbers). Moreover, you could include or exclude specific fixation (e.g., exclude the first fixation).  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2820%29.PNG" alt="iMap4 GUI16" />  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2821%29.PNG" alt="iMap4 GUI17" />  
+Now you can proceed to the next step in the GUI: [Smoothing Methods](https://github.com/iBMLab/iMap4/wiki/Using-the-GUI-(3):-Create-smoothed-fixation-matrix)
