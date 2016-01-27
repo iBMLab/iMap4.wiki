@@ -4,15 +4,15 @@ Bolker, B. M., Brooks, M. E., Clark, C. J., Geange, S. W., Poulsen, J. R., Steve
 
 Caldara, R., & Miellet, S. (2011). iMap: A Novel Method for Statistical Fixation Mapping of Eye Movement data, _Behavior Research Methods, 43_(3), 864-78  
 
-Christensen, R. (2011). _Plane Answers to Complex Questions: The Theory of Linear Models_: Springer.  
+Christensen, R. (2011). _Plane Answers to Complex Questions: The Theory of Linear Models_. Springer.  
 
-McCulloch, C. E., Searle, S. R., & Neuhaus, J. M. (2011). _Generalized, Linear, and Mixed Models_: Wiley.  
+McCulloch, C. E., Searle, S. R., & Neuhaus, J. M. (2011). _Generalized, Linear, and Mixed Models_. Wiley.  
 
 Miellet, S., Lao, J., & Caldara, R. (2014). An appropriate use of iMap produces correct statistical results: a reply to McManus (2013) iMAP and iMAP2 produce erroneous statistical maps of eye-movement differences. _Perception, 43_, 451-457.  
 
-Pinheiro, J. C., & Bates, D. M. (2000). _Mixed-Effects Models in S and S-PLUS_: Springer.  
+Pinheiro, J. C., & Bates, D. M. (2000). _Mixed-Effects Models in S and S-PLUS_. Springer.  
 
-Raudenbush, S. W., & Bryk, A. S. (2002). _Hierarchical Linear Models: Applications and Data Analysis Methods_: SAGE Publications.  
+Raudenbush, S. W., & Bryk, A. S. (2002). _Hierarchical Linear Models: Applications and Data Analysis Methods_. SAGE Publications.  
 
 Smith S.M., & Nichols, T.E. (2009). Threshold-free cluster enhancement: addressing problems of smoothing, threshold dependence and localisation in cluster inference. _Neuroimage, 44_(1), 83-98  
 
