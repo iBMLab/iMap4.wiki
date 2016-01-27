@@ -33,7 +33,7 @@ In this step, you can rename the columns and create new predictor from existing 
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%288%29.PNG" alt="iMap4 GUI3" />  
 Column name could be changed here by manual input.
 
-You can also import a .txt file with one column name on each line.  
+You can also import a [.txt](https://github.com/iBMLab/iMap4/blob/master/Data_Sample_with_codes/Data_sample_DEMO/label.txt) file with one column name on each line.  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%289%29.PNG" alt="iMap4 GUI3" />  
 
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2810%29.PNG" alt="iMap4 GUI3" />  
