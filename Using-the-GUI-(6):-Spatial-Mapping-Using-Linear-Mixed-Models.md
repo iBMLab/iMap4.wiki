@@ -32,5 +32,5 @@ _Please note: *i*Map4 fits a linear mixed model for each pixel within the mask, 
 
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2837%29.PNG" alt="iMap4 GUI33" />  
 
-Well, now that _i_Map4 is running, you can go get a cup of tea and check you Facebook ;-)
+Well, now that *i*Map4 is running, you can go get a cup of tea and check you Facebook ;-)
 Alternatively, check our [Github page](https://github.com/iBMLab) to see other exciting projects we are currently working on.
