@@ -11,6 +11,7 @@
 * [[Using the GUI (3): Create smoothed fixation matrix]]
 * [[Using the GUI (4): Optional for preprocessing]]
 * [[Using the GUI (5): Descriptive Statistics Report]]
+* [[Using the GUI (6): Spatial Mapping Using Linear Mixed Models]]
 
 **Example 2**
 
