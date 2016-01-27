@@ -12,6 +12,8 @@ For each of the categorical condition, *i*Map4 output the mean fixation map for 
 
 Moreover, you can save the descriptive statistics for all possible combinations of a set of selected conditions.  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2828%29.PNG" alt="iMap4 GUI25" />  
+
+The output figures including the following:  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2832%29.PNG" alt="iMap4 GUI26" />  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2830%29.PNG" alt="iMap4 GUI27" />  
 
