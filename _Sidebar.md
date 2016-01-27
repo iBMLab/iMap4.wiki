@@ -16,3 +16,5 @@
 
 **Future development**
 
+**Additional information**
+* [[Credit page]]
