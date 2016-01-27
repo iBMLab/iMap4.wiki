@@ -8,6 +8,7 @@
 * [[Background of Example 1]]
 * [[Using the GUI (1): Import Data and label columns]]
 * [[Using the GUI (2): Parameters and Conditions]]
+* [[Using the GUI (3): Create smoothed fixation matrix]]
 
 **Example 2**
 
