@@ -15,4 +15,31 @@
 
 ### Statistics and Hypothesis testing
 
-  * **imapLMMcontrast** - It takes [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap) and outputs the conventional model fitting parameters and model statistics. 
+  * **imapLMMcontrast** - It takes [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap) and outputs the conventional model fitting parameters and model statistics in [StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap).  
+
+      Usage: [StatMap] = **imapLMMcontrast**([LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap),opt)  
+      opt is a structure specifying the statistics in [StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap).  
+    * opt.type     - model/fixed/random/model beta/predictor beta  
+    * opt.alpha    - default 0.05  
+    * opt.c        - for coefficients and Catepredictors only, cell array containing contrast vector/matrix  
+    * opt.h        - for coefficients and Catepredictors only, cell array containing hypothesis vector/matrix  
+    * opt.onetail  - option to do onetail test, perform on two tail threshold for convenience (alpha/2)  
+    * opt.name     - for coefficients and Catepredictors only, name of each contrast (for plotting)  
+
+  * **imapLMMmcc** - We need to account for the Type I error resulting from massive univariate, pixel-wise testing before we can interpret the statistical output from **imapLMMcontrast**. Using **imapLMMmcc**, you can either 1) apply conventional multiple comparison correction on the _p_-value; 2) apply non-parametric statistics based on resampling that have good control for both Type I and II error. We highly recommend option 2). In *i*Map4 we developed and implemented two resampling algorithms: a) permutation, b) bootstrap spatial clustering. Resampling is performed in **imapLMMresampling**.
+
+      Usage: [StatMap_c]=imapLMMmcc([StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap),[LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap),mccopt,varargin)
+      mccopt is a structure specifying the method for multiple comparison problem.  
+    * mccopt.methods  - fdr/bonferroni/randomfield/cluster/bootstrap/permutation  
+    * mccopt.bootopt  - 1 cluster mass, 2 cluster size, 3 both, 4 dense  
+    * mccopt.bootgroup- grouping variable for bootstrap and permutation (to keep group variance constant). Input must be a cell specifying the grouping variables in the PredictorM  
+    * mccopt.nboot    - number of resampling for bootstrap or permutation  
+    * mccopt.sigma    - smoothing parameter (for Random field test)  
+    * mccopt.clustSize- cluster size threshold (for cluster test)  
+    * mccopt.clustVal - cluster value threshold (for cluster test)  
+    * mccopt.parametic- for FDR  
+    * mccopt.tfce   - signal enhancement base on Threshold-free cluster enhancement developed by Smith & Nichols, 2009  
+
+      varargin - replace it with [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap) for resampling algorithm.
+
+New statistics are save in the original [StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap) as a updated output [StatMap_c](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap)
