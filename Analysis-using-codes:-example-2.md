@@ -3,3 +3,4 @@ Using iMap4, we created the single-trial 2D fixation duration map and smoothed a
     Pixel_Intensity ~ Observer culture + Blindspot size + Observer culture * Blindspot size + (1 | subject)      
 
 Only the predictor of subject was treated as random effects and the model was fitted with maximum likelihood estimation (ML). 
+
