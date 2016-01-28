@@ -4,14 +4,16 @@
 
       Usage: [LMMmap,lmexample] = **imapLMM**(FixMap,PredictorM,Mask,opt,formula,varargin)  
       Input: 
-    * FixMap - total number of trials × xSize × ySize  
-    * PredictorM - dataset format of condition Matrix, total number of trials × number of predictor. Categorical column must set to nominal  
-    * Mask - 2D mask, for reducing the number of computation  
+    * [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap) - total number of trials × xSize × ySize  
+    * [PredictorM](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#predictorm) - dataset format of condition Matrix, total number of trials × number of predictor. Categorical column must set to nominal  
+    * [Mask](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#mask) - 2D mask, for reducing the number of computation  
     * opt - structure. option to define parallel grid (opt.parallelname) and option to compute each single categorical condition beta (opt.singlepredi)  
     * formula/varargin - same as fitlme, type '>>help fitlme' for more information    
 
   * **imapGLMM** - same usage as **imapLMM**, but instead of fitting a Linear Mixed Model it fits a Generalized Linear Mixed Model. It gives you the possibility to fit other distribution in the exponential family. However, you cannot perform spatial clustering on the output yet - we are still developing appropriate method for the statistical testing of spatial GLMM model.
 
+
+***
 
 ### Statistics and Hypothesis testing
 
@@ -31,7 +33,7 @@
       Usage: [StatMap_c]=imapLMMmcc([StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap),[LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap),mccopt,varargin)
       mccopt is a structure specifying the method for multiple comparison problem.  
     * mccopt.methods  - fdr/bonferroni/randomfield/cluster/bootstrap/permutation  
-    * mccopt.bootopt  - 1 cluster mass, 2 cluster size, 3 both, 4 dense  
+    * mccopt.bootopt  - 1 cluster mass, 2 cluster size, 3 both cluster mass and size, 4 cluster dense  
     * mccopt.bootgroup- grouping variable for bootstrap and permutation (to keep group variance constant). Input must be a cell specifying the grouping variables in the PredictorM  
     * mccopt.nboot    - number of resampling for bootstrap or permutation  
     * mccopt.sigma    - smoothing parameter (for Random field test)  
@@ -43,3 +45,28 @@
       varargin - replace it with [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap) for resampling algorithm.
 
 New statistics are save in the original [StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap) as a updated output [StatMap_c](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap)
+
+  * **imapLMMresample** - It performs a nonparametric statistical test by calculating Monte-Carlo estimates of the significance probabilities and/or critical values from the resampling distribution.
+  
+      This function is called by imapLMMmcc with bootstrap or permutation option, but you can call it independently as well.  
+
+      Input: 
+    * [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap) - same one you used in **imapLMM**  
+    * [Mask](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#mask) - same one you used in **imapLMM**. 
+    * DX - fixed effect design matrix  
+    * Zx - random effect design matrix   
+    * c - contrast matrix  
+    * h - hypothesis matrix   
+    * effect - fixed/random  
+    * method - permutation/bootstrap  
+    * nboot - number of resampling  
+    * grouping - specify group index to keeping the group variance constant  
+    * rmRE - 1 remove random effect, 0 keeping subject variance  
+
+    Output:  
+    * ResampStat - A structure with field {parameters} {resampleTABLE} {resampleFvalue} {resamplePvalue} {resmapleBeta}
+
+
+***
+
+### Figure output and Post-Hoc analysis
