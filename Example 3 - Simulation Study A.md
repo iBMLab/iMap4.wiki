@@ -201,7 +201,7 @@ ds=set(ds,'VarNames',{'fixN','rl','cl','rating','is'});
 export(ds,'File','STrate.csv','Delimiter',',');
 ```
 
-Using the core function to fit a linear mixed model:
+Using the core functions to fit a linear mixed model and perform statistics:
 
 ```
 %% Linear Mixed Modeling with imapLMM
@@ -246,3 +246,4 @@ The significant regression coefficients of Rating are shown below. *i*Map4 accur
 
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/exp3%20(3).png" alt="example3-3" />  
 
+You can find the simulation code [here](https://github.com/iBMLab/iMap4/blob/master/Data_Sample_with_codes/imap_DEMO_ST1.m) with some additional information.
