@@ -155,7 +155,7 @@ opt1.type='model';
 imapLMMdisplay(StatMap,0)
 ```
 
-Then we can performed ANOVA on the LMM
+After model fitting, we perform ANOVA to test the two main effects and their interactions. The code block below applied a bootstrap clustering test using cluster dense as criteria with 1000. We found a significant interaction and the main effect of Blindspot size, but not the main effect of culture (See Figure_a below). 
 
 ```
 %% plot fixed effec(anova result)
@@ -181,7 +181,7 @@ mccopt.tfce=0;
 imapLMMdisplay(StatMap_c,1)
 ```
 
-We can performed other linear contrast:  
+Moreover, by performing linear contrast of the model coefficients, we reproduced the figure 2 as in Miellet, et al (2012). (See Figure_b below)   
 
 ```
 %% Compute linear contrast (reproduce figure 2 as in the orignial paper)
@@ -214,7 +214,7 @@ mccopt.tfce=0;
 imapLMMdisplay(StatMap_c,1)
 ```
 
-For each unique catigorical condition, we can compute an "above chance" fixation pattern map. 
+For each unique categorical condition, we can compute an "above chance" fixation pattern map. 
 
 ```
 %% Single predictor (above chance fixate)
@@ -248,5 +248,6 @@ mccopt.tfce=0;
 imapLMMdisplay(StatMap_c,1,[],'parula')
 ```
 
-
-
+The result using *i*Map4:
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/example2.png" alt="example2" />  
+  
