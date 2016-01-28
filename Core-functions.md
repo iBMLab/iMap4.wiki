@@ -2,7 +2,7 @@
   
   * **imapLMM** - Core function of *i*Map4. It called Matlab class _LinearMixedModel_ from Statistics Toolbox™ (R2013b or above) to estimate the LMM function.  
   
-      Usage: [[LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), lmexample] = **imapLMM**([FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap), [PredictorM](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#predictorm), [Mask](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#mask), opt, formula, varargin)  
+    Usage: [[LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), lmexample] = **imapLMM**([FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap), [PredictorM](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#predictorm), [Mask](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#mask), opt, formula, varargin)  
       Input: 
     * [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap) - total number of trials × xSize × ySize  
     * [PredictorM](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#predictorm) - dataset format of condition Matrix, total number of trials × number of predictor. Categorical column must set to nominal  
