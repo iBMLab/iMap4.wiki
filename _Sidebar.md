@@ -1,6 +1,10 @@
 **Intro**
 * [[Overview]]
 
+**Theory**
+* [[Linear Mixed Models]]
+* [[Pixel-Wise Modeling and Spatial Clustering]]
+
 **Installation**
 * [[Installation and running the GUI]]
 
