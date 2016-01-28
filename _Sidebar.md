@@ -19,6 +19,12 @@
 
 **Example 4**
 
+**Data structures and function usage**
+* [[Core functions]]
+* [[Input Matrix]]
+* [[LMMmap]]
+* [[StatMap, Posthoc and figure outputs]]
+
 **Other useful features and function**
 
 **Future development**
