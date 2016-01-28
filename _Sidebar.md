@@ -24,10 +24,10 @@
 * [[Analysis using codes: example 2]]
 
 **Example 3**
-* [[Basic setup of Example 3]]
+* [[Example 3 - Simulation Study A]]
 
 **Example 4**
-* [[Basic setup of Example 4]]
+* [[Example 4 - Simulation Study B]]
 
 **Data structures and function usage**
 * [[Core functions]]

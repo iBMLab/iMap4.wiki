@@ -10,3 +10,5 @@ In short, the example dataset consists of eye movement data from twenty male obs
 ![paper fig2](http://www.nature.com/article-assets/npg/srep/2016/160121/srep18551/images_hires/w926/srep18551-f4.jpg)
 
 Fixation durations were projected into the two-dimensional space according to their coordinates at the single-trial level. Fixation duration maps were first smoothed at 1° of visual angle. We used the “estimated” option by taking the expected values across trial within the same condition independently for each observer. To reduce the computational time, we down-sampled the fixation map to 256*205 pixels, and applied a mask to only model the pixels with average duration larger than half of the minimum fixation duration input. 
+
+You can follow the step to perform the analysis using the GUI, or run the analysis code [here](https://github.com/iBMLab/iMap4/blob/master/Data_Sample_with_codes/imap_DEMO.m)

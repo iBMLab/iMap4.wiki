@@ -251,3 +251,6 @@ imapLMMdisplay(StatMap_c,1,[],'parula')
 The result using *i*Map4:
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/example2.png" alt="example2" />  
   
+  
+  
+You can find the analysis code [here](https://github.com/iBMLab/iMap4/blob/master/Data_Sample_with_codes/imap_blindspot.m)
