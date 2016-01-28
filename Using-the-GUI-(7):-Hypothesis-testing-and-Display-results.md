@@ -23,6 +23,7 @@ Click **ANOVA** to perform F-test on the main effect and/or interaction of the f
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2844%29.PNG" alt="iMap4 GUI40" />  
 
 For multiple comparison correction, many options are included in *i*Map4: FDR, Bonferroni Correction, Random Field Theory, Bootstrap Spatial Clustering and Permutation. Bootstrap Spatial Clustering method is the default option, as its familywise error rate (FWER) has already been validated by our team.   
+
 You could also perform the multiple comparison correction on the TFCE map instead of the original statistic values (Smith and Nichols, 2009).  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2845%29.PNG" alt="iMap4 GUI41" />  
 
