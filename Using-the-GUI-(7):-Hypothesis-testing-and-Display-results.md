@@ -37,7 +37,7 @@ Then wait a few minutes for the resampling to finish...
 Save the result  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2848%29.PNG" alt="iMap4 GUI44" />  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2849%29.PNG" alt="iMap4 GUI45" />  
-*Please note: saving could be slow, be patient if it seems nothing happens.*
+*Please note: saving could be slow, be patient if it seems nothing happen.*
 
 And you can plot the result after control for multiple comparison problem! Below is the new result with a different colormap. As you can see below the result after MCC, many small significant areas are actually false positive (Type I error).  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2850%29.PNG" alt="iMap4 GUI46" />  
@@ -48,7 +48,7 @@ The resulting statistic values and masks are in Matlab Structure format: StatMap
 
 ***
 ### Perform Linear Contrast on Categorical Predictors  
-*Please note: this option do not applied if you set the 'SinglePredi' parameter to 0 in the model fitting. Here the categorical predictors are estimated with a full model only containing categorical conditions. In another word, *i*Map4 removes all the covariance from continuous predictors in the original model and then fits a full model with all interactions on the categorical conditions. In the example showing here the two models are identical. For more information such as how to perform linear contrast on the original model coefficients, please check the example codes.*  
+*Please note: this option do not applied if you set the 'SinglePredi' parameter to 0 in the model fitting. Here the categorical predictors are estimated with a full model only containing categorical conditions. In another word, iMap4 removes all the covariance from continuous predictors in the original model and then fits a full model with all interactions on the categorical conditions. In the example showing here the two models are identical. For more information such as how to perform linear contrast on the original model coefficients, please check the example codes.*  
 
 Click **Linear Contrast** to proceed. This step is very similar to performing ANOVA.  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2852%29.PNG" alt="iMap4 GUI48" />  
@@ -70,3 +70,26 @@ In the example shown above, the c = [1 0 0 0 -1 0] and h = [0]. If you had selec
 
 The result below is the figure output after multiple comparison correction using Bootstrap Clustering as MCC and displayed in another colormap setting.  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2855%29.PNG" alt="iMap4 GUI51" />  
+
+
+You can also perform a one-tail t-test of a single predictor against the “baseline activation” (the mean fixation intensity within the mask). The result will show the significant above chance fixation region.  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2856%29.PNG" alt="iMap4 GUI52" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2857%29.PNG" alt="iMap4 GUI53" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2858%29.PNG" alt="iMap4 GUI54" />  
+
+
+In all the above cases, you have the option to visualize the distribution of the statistical value by putting “1” in the relevant display option.
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2859%29.PNG" alt="iMap4 GUI55" />  
+
+
+
+***
+### Display Saved StatMap or StatMap_c
+Once the StatMap or StatMap_c has been saved, you can visualize it again by loading them directly.  
+
+Select **StatMap** from below:
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2860%29.PNG" alt="iMap4 GUI56" />  
+
+or select **Display Results** from below:
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2861%29.PNG" alt="iMap4 GUI57" />  
+
