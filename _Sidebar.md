@@ -21,6 +21,7 @@
 
 **Example 2**
 * [[Background of Example 2]]
+* [[Prepare input matrix]]
 
 **Example 3**
 * [[Basic setup of Example 3]]
