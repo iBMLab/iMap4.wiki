@@ -89,8 +89,8 @@ TblST.groupST=nominal(TblST.groupST);
 TblST.groupST(TblST.groupST=='1')='WC';
 TblST.groupST(TblST.groupST=='2')='EA';
 TblST.groupST=nominal(TblST.groupST);
-
 ```
+
 ```
 %% rescale
 scale=150/mean([xSize,ySize]);
@@ -100,6 +100,7 @@ for it=1:size(TblST,1)
     fixmapMat2ST(it,:,:)=imresize(squeeze(fixmapMatST(it,:,:)),scale);
 end
 ```
+
 ```
 %% mean map
 figure('NumberTitle','off','Name','Mean fixation bias');
