@@ -93,4 +93,4 @@ New statistics are save in the original [StatMap](https://github.com/iBMLab/iMap
     * flag     - 1 display result (default)  
     * formula2 - using another LMM formula other than the original model to perform posthoc  
     
-    You can find a visual example [here](https://github.com/iBMLab/iMap4/wiki/Using-the-GUI-(9):-Post-hoc-analysis)
+    You can find a visual example [here](https://github.com/iBMLab/iMap4/wiki/Using-the-GUI-(8):-Post-hoc-analysis)
