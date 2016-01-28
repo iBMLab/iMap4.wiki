@@ -22,7 +22,7 @@ Click **Model Fitting** to visualize the R^2, adjusted-R^2, AIC, BIC, Log-Likeli
 Click **ANOVA** to perform F-test on the main effect and/or interaction of the fixed effects. The result of parametric test will be displayed first, then followed by multiple comparison correction or non-parametric statistics (currently nested under multiple comparison correction tab).  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2844%29.PNG" alt="iMap4 GUI40" />  
 
-For multiple comparison correction, many options are included in *i*Map4: FDR, Bonferroni Correction, Random Field Theory, Bootstrap Spatial Clustering and Permutation. Bootstrap Spatial Clustering method is the default option, as its familywise error rate (FWER) has already been validated by our team.  
+For multiple comparison correction, many options are included in *i*Map4: FDR, Bonferroni Correction, Random Field Theory, Bootstrap Spatial Clustering and Permutation. Bootstrap Spatial Clustering method is the default option, as its familywise error rate (FWER) has already been validated by our team.   
 You could also perform the multiple comparison correction on the TFCE map instead of the original statistic values (Smith and Nichols, 2009).  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2845%29.PNG" alt="iMap4 GUI41" />  
 
@@ -38,7 +38,7 @@ Save the result
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2849%29.PNG" alt="iMap4 GUI45" />  
 *Please note: saving could be slow, be patient if it seems nothing happens.*
 
-As you can see below the result after MCC, many small significant areas are actually false positive (Type I error).  
+And you can plot the result after control for multiple comparison problem! Below is the new result with a different colormap. As you can see below the result after MCC, many small significant areas are actually false positive (Type I error).  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2850%29.PNG" alt="iMap4 GUI46" />  
 
 The resulting statistic values and masks are in Matlab Structure format: StatMap (before MCC) or StatMap_c (after MCC). They are saved in the same directory with LMMmap, while the figures are saved under a new folder in .eps format. If a background file is included in display option, the same statistic map will be displayed overlaying on top of the background file.  
