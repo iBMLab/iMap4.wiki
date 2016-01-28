@@ -1,5 +1,5 @@
 ### Smoothing  
-This step produces a 3D smoothed fixation map (size number_of_item × xSize × ySize). Raw fixation map is smoothed by convolve with a Gaussian Kernel in two ways in *i*Map4: 
+This step produces a 3D smoothed fixation map (number_of_item × xSize × ySize). Raw fixation map is smoothed by convolve with a Gaussian Kernel in two ways in *i*Map4: 
 
 1. The estimated method - the first dimension coded for each condition in each participant; 
 2. Single-trial method - the first dimension coded for each single trial.  
