@@ -29,5 +29,26 @@ A Matlab structure outputed from **imapLMMcontrast** or **imapLMMmcc**. It conta
 
 ### Posthoc
 
+A Matlab structure outputed from **imapLMMposthoc**. It contains the following fields:  
 
-### Figure outputs
+{SelectCluster}
+   A binary map of the data-driven ROI
+
+{DF}
+   degrees of freedom
+
+{beta}
+   A square matrix of all possible pair-wise contrast for Categorical predictors.
+
+{Tval}
+   Statistics (t-value) of the above contrast.
+
+{pval}
+   Statistics (p-value) of the above contrast.
+
+
+### Figure outputs  
+
+All output from **imapLMMdisplay** are saved automatically as .eps files. Other format could be saved manually as the figures will remain open.
+
+Figure output from **descriptive_part** are saved as .png files.
