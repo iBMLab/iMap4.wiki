@@ -33,7 +33,7 @@
   
   * **imapLMMmcc** - We need to account for the Type I error resulting from massive univariate, pixel-wise testing before we can interpret the statistical output from **imapLMMcontrast**. Using **imapLMMmcc**, you can either 1) apply conventional multiple comparison correction on the _p_-value; 2) apply non-parametric statistics based on resampling that have good control for both Type I and II error. We highly recommend option 2). In *i*Map4 we developed and implemented two resampling algorithms: a) permutation, b) bootstrap spatial clustering. Resampling is performed in **imapLMMresampling**.
   
-      Usage: StatMap_c = imapLMMmcc([StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap), [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), mccopt, varargin)  
+      Usage: StatMap_c = **imapLMMmcc**([StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap), [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), mccopt, varargin)  
       mccopt is a structure specifying the method for multiple comparison problem.  
     * mccopt.methods  - fdr/bonferroni/randomfield/cluster/bootstrap/permutation  
     * mccopt.bootopt  - 1 cluster mass, 2 cluster size, 3 both cluster mass and size, 4 cluster dense  
@@ -52,8 +52,9 @@ New statistics are save in the original [StatMap](https://github.com/iBMLab/iMap
   
   * **imapLMMresample** - It performs a nonparametric statistical test by calculating Monte-Carlo estimates of the significance probabilities and/or critical values from the resampling distribution.
   
-      This function is called by imapLMMmcc with bootstrap or permutation option, but you can call it independently as well.  
-      Usage: ResampStat = imapLMMresample([FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap), [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), c, h, effect, method, nboot, grouping, rmRE)  
+      This function is called by **imapLMMmcc** internally with bootstrap or permutation option, but you can call it independently as well.  
+  
+      Usage: ResampStat = **imapLMMresample**([FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap), [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), c, h, effect, method, nboot, grouping, rmRE)  
       Input: 
     * [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap) - same one you used in **imapLMM**  
     * [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap)- output of **imapLMM**. 
@@ -76,7 +77,7 @@ New statistics are save in the original [StatMap](https://github.com/iBMLab/iMap
   
   * **imapLMMdisplay**   
 
-      Usage: imapLMMdisplay([StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap), normalized, backgroundfile, colourmap, colormaprange, distplot, foldername)  
+      Usage: **imapLMMdisplay**([StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap), normalized, backgroundfile, colourmap, colormaprange, distplot, foldername)  
       It displays output of **imapLMMcontrast** or **imapLMMmcc**. 
     * normalized - colormap value will be normalized [1] as default for multiple contrast. 
     * backgroundfile could be [image path]/[matrix]/[empty]
@@ -87,7 +88,7 @@ New statistics are save in the original [StatMap](https://github.com/iBMLab/iMap
   
   * **imapLMMposthoc** - Post-hoc contrast on raw/smoothed data (total fixation duration or fixation number), based on significant linear contrast. A interface will allow you to select one or more significant clusters. Notice: mean fixation duration could be computed by total fixation duration./fixation number  
 
-      Usage: [PostHoc](https://github.com/iBMLab/iMap4/wiki/StatMap%2C-Posthoc-and-figure-outputs#posthoc) = imapLMMposthoc([StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap), [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap), [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), method, flag, formula2)  
+      Usage: [PostHoc](https://github.com/iBMLab/iMap4/wiki/StatMap%2C-Posthoc-and-figure-outputs#posthoc) = **imapLMMposthoc**([StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap), [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap), [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), method, flag, formula2)  
     * method   - 'mean' or 'sum' value in the cluster  
     * flag     - 1 display result (default)  
     * formula2 - using another LMM formula other than the original model to perform posthoc  
