@@ -4,8 +4,8 @@
   
     Usage: [[LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), lmexample] = **imapLMM**([FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap), [PredictorM](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#predictorm), [Mask](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#mask), opt, formula, varargin)  
       Input: 
-    * [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap) - total number of trials × xSize × ySize  
-    * [PredictorM](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#predictorm) - dataset format of condition Matrix, total number of trials × number of predictor. Categorical column must set to nominal  
+    * [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap) - total number of items × xSize × ySize  
+    * [PredictorM](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#predictorm) - dataset format of condition Matrix, total number of items × number of predictor. Categorical column must set to nominal  
     * [Mask](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#mask) - 2D mask, for reducing the number of computation  
     * opt - structure. option to define parallel grid (opt.parallelname) and option to compute each single categorical condition beta (opt.singlepredi)  
     * formula/varargin - same as fitlme, type '>>help fitlme' for more information    
