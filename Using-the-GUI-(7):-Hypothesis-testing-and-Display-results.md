@@ -47,4 +47,16 @@ The resulting statistic values and masks are in Matlab Structure format: StatMap
 
 
 ***
-### Perform Linear Contrast on Categorical Predictors 
+### Perform Linear Contrast on Categorical Predictors  
+*Please note: this option does not applied if you set the 'SinglePredi' parameter to 0 in the model fitting. In addition, Categorical Predictors are extracted from the model fitting of a full rank model without continuous predictors, which might not be the same model as your linear formula. For more information, please check the example codes.*  
+
+Click **Linear Contrast** to proceed. This step is very similar to performing ANOVA.  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2852%29.PNG" alt="iMap4 GUI48" />  
+
+In the example above, the following linear contrast will perform:   
+  
+      H0 ∶ c100_back － cNV_back = h  vs.  H1 ∶ c100_back － cNV_back ≠ h
+  
+A pop-up will appear for you to specify the hypothesis (h, usually is 0), p-value threshold (alpha, usually is .05), and the Name of the contrast test.
+
+
