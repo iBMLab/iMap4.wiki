@@ -21,7 +21,7 @@
 
 **Example 2**
 * [[Background of Example 2]]
-* [[Prepare input matrix]]
+* [[Analysis using codes: example 2]]
 
 **Example 3**
 * [[Basic setup of Example 3]]
