@@ -12,6 +12,8 @@
 * [[Using the GUI (4): Optional for preprocessing]]
 * [[Using the GUI (5): Descriptive Statistics Report]]
 * [[Using the GUI (6): Spatial Mapping Using Linear Mixed Models]]
+* [[Using the GUI (7): Hypothesis testing]]
+* [[Using the GUI (8): Post-hoc analysis]]
 
 **Example 2**
 * [[Background of Example 2]]
