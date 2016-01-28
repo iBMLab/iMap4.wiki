@@ -34,9 +34,7 @@
 * [[Input Matrix]]
 * [[LMMmap]]
 * [[StatMap, Posthoc and figure outputs]]
-
-**Other useful features and function**
-* [[Stand-alone functions in ./imap_utilities and ./GUI]]
+* [[Other useful features and function]]
 
 **Type I error rate and power analysis**
 * [[Family-wise error rate (FWER) under H0]]
