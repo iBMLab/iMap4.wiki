@@ -125,7 +125,6 @@ imagesc(squeeze(mean(fixmapMat2ST,1)));axis('equal','off')
 subplot(1,2,2)
 masktmpST=squeeze(mean(fixmapMat2ST,1))>.0045;
 imagesc(masktmpST);axis('equal','off')
-
 ```
 
 We then applied a full model on the single-trial fixation duration map made used of the “single-trial” option in *i*Map4:  
@@ -141,7 +140,6 @@ opt.singlepredi=1;
 [LMMmap,lmexample]=imapLMM(fixmapMat2ST,TblST,masktmpST,opt, ...
    'PixelIntensity ~ groupST + blinkspotST +  groupST:blinkspotST + (1|sbjST)','DummyVarCoding','effect');
 toc
-
 ```
 
 First check the model fitting parameters:
@@ -154,7 +152,6 @@ opt1.type='model';
 [StatMap]=imapLMMcontrast(LMMmap,opt1);
 % output figure;
 imapLMMdisplay(StatMap,0)
-
 ```
 
 Then we can performed ANOVA on the LMM
@@ -248,7 +245,6 @@ mccopt.tfce=0;
 
 % output figure;
 imapLMMdisplay(StatMap_c,1,[],'parula')
-
 ```
 
 
