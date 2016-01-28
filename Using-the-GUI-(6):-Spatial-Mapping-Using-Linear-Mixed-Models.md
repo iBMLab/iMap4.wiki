@@ -1,5 +1,5 @@
 ### Linear Mixed Modelling in *i*Map4  
-A pop-up will ask for the already saved FixMap, Mask and PredictorM after you click on the **Linear Mixed Model**.  
+A pop-up will ask for the already saved [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap),[PredictorM](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#predictorm), and [Mask](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#mask) after you click on the **Linear Mixed Model**.  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2833%29.PNG" alt="iMap4 GUI29" />  
 
 Then you can select your fixed effect (main and/or interaction) and random effect.  
