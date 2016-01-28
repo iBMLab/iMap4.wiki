@@ -61,12 +61,12 @@ A pop-up will appear for you to specify the hypothesis (h, usually is 0), p-valu
 
 Essentially, linear contrast performs the hypothesis testing of
   
-      H0 ∶ **c**×**_β_** = h  vs.  H1 ∶ **c**×**_β_** ≠ h
+      H0 ∶ c × β = h  vs.  H1 ∶ c × β ≠ h
   
-In the example shown above, the c = [1 0 0 0 -1 0] and h = [0]. If you had selected an unbalance contrast (for example c = [1 0 0 0 -1 -1]), iMap 4 will balances the contrast vector before continue (change the original c into c’ = [2 0 0 0 -1 -1]).
-
+In the example shown above, the c = [1 0 0 0 -1 0] and h = [0]. If you had selected an unbalance contrast (for example c = [1 0 0 0 -1 -1]), iMap 4 will balances the contrast vector before continue (change the original c into c1 = [2 0 0 0 -1 -1]).  
 
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2853%29.PNG" alt="iMap4 GUI49" />  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2854%29.PNG" alt="iMap4 GUI50" />  
 
-
-
+The result below is the figure output after multiple comparison correction using Bootstrap Clustering as MCC and displayed in another colormap setting.  
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2855%29.PNG" alt="iMap4 GUI51" />  
