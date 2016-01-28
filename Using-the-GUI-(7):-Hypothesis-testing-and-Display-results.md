@@ -48,7 +48,7 @@ The resulting statistic values and masks are in Matlab Structure format: StatMap
 
 ***
 ### Perform Linear Contrast on Categorical Predictors  
-*Please note: this option does not applied if you set the 'SinglePredi' parameter to 0 in the model fitting. In addition, Categorical Predictors are extracted from the model fitting of a full rank model without continuous predictors, which might not be the same model as your linear formula. For more information, please check the example codes.*  
+*Please note: this option do not applied if you set the 'SinglePredi' parameter to 0 in the model fitting. Here the categorical predictors are estimated with a full model only containing categorical conditions. In another word, *i*Map4 removes all the covariance from continuous predictors in the original model and then fits a full model with all interactions on the categorical conditions. In the example showing here the two models are identical. For more information such as how to perform linear contrast on the original model coefficients, please check the example codes.*  
 
 Click **Linear Contrast** to proceed. This step is very similar to performing ANOVA.  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2852%29.PNG" alt="iMap4 GUI48" />  
@@ -57,6 +57,16 @@ In the example above, the following linear contrast will perform:
   
       H0 ∶ c100_back － cNV_back = h  vs.  H1 ∶ c100_back － cNV_back ≠ h
   
-A pop-up will appear for you to specify the hypothesis (h, usually is 0), p-value threshold (alpha, usually is .05), and the Name of the contrast test.
+A pop-up will appear for you to specify the hypothesis (h, usually is 0), p-value threshold (alpha, usually is .05), and the Name of the contrast test.  
+
+Essentially, linear contrast performs the hypothesis testing of
+  
+      H0 ∶ **c**×**_β_** = h  vs.  H1 ∶ **c**×**_β_** ≠ h
+  
+In the example shown above, the c = [1 0 0 0 -1 0] and h = [0]. If you had selected an unbalance contrast (for example c = [1 0 0 0 -1 -1]), iMap 4 will balances the contrast vector before continue (change the original c into c’ = [2 0 0 0 -1 -1]).
+
+
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2853%29.PNG" alt="iMap4 GUI49" />  
+
 
 
