@@ -14,10 +14,13 @@
 * [[Using the GUI (6): Spatial Mapping Using Linear Mixed Models]]
 
 **Example 2**
+* [[Background of Example 2]]
 
 **Example 3**
+* [[Basic setup of Example 3]]
 
 **Example 4**
+* [[Basic setup of Example 4]]
 
 **Data structures and function usage**
 * [[Core functions]]
@@ -26,8 +29,14 @@
 * [[StatMap, Posthoc and figure outputs]]
 
 **Other useful features and function**
+* [[Stand-alone functions in ./imap_utilities and ./GUI]]
+
+**Type I error rate and power analysis**
+* [[Family-wise error rate (FWER) under H0]]
+* [[Power analysis]]
 
 **Future development**
+* [[Future development]]
 
 **Additional information**
 * [[References]]
