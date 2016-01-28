@@ -10,7 +10,9 @@
     * opt - structure. option to define parallel grid (opt.parallelname) and option to compute each single categorical condition beta (opt.singlepredi)  
     * formula/varargin - same as fitlme, type '>>help fitlme' for more information    
 
+
   * **imapGLMM** - same usage as **imapLMM**, but instead of fitting a Linear Mixed Model it fits a Generalized Linear Mixed Model. It gives you the possibility to fit other distribution in the exponential family. However, you cannot perform spatial clustering on the output yet - we are still developing appropriate method for the statistical testing of spatial GLMM model.
+
 
 
 ***
@@ -27,6 +29,7 @@
     * opt.h        - for coefficients and Catepredictors only, cell array containing hypothesis vector/matrix  
     * opt.onetail  - option to do onetail test, perform on two tail threshold for convenience (alpha/2)  
     * opt.name     - for coefficients and Catepredictors only, name of each contrast (for plotting)  
+
 
   * **imapLMMmcc** - We need to account for the Type I error resulting from massive univariate, pixel-wise testing before we can interpret the statistical output from **imapLMMcontrast**. Using **imapLMMmcc**, you can either 1) apply conventional multiple comparison correction on the _p_-value; 2) apply non-parametric statistics based on resampling that have good control for both Type I and II error. We highly recommend option 2). In *i*Map4 we developed and implemented two resampling algorithms: a) permutation, b) bootstrap spatial clustering. Resampling is performed in **imapLMMresampling**.
 
@@ -45,6 +48,7 @@
       varargin - replace it with [FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap) for resampling algorithm.
 
 New statistics are save in the original [StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap) as a updated output [StatMap_c](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap)
+
 
   * **imapLMMresample** - It performs a nonparametric statistical test by calculating Monte-Carlo estimates of the significance probabilities and/or critical values from the resampling distribution.
   
@@ -65,9 +69,11 @@ New statistics are save in the original [StatMap](https://github.com/iBMLab/iMap
     * ResampStat - A structure with field {parameters} {resampleTABLE} {resampleFvalue} {resamplePvalue} {resmapleBeta}
 
 
+
 ***
 
 ### Figure output and Post-Hoc analysis
+
   * **imapLMMdisplay**   
 
       Usage: imapLMMdisplay([StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap,-Posthoc-and-figure-outputs#statmap),normalized,backgroundfile,colourmap,colormaprange,distplot,foldername)  
@@ -77,6 +83,7 @@ New statistics are save in the original [StatMap](https://github.com/iBMLab/iMap
     * colormap could be predefined. *i*Map4 implemented a red-blue map as default but looks not as good as the new colormap parula in Matlab
     * output distribution of statistic value (optional, default 0)
     * foldername - string to specify a foldername to save the output.
+
 
   * **imapLMMposthoc** - Post-hoc contrast on raw/smoothed data (total fixation duration or fixation number), based on significant linear contrast. A interface will allow you to select one or more significant clusters. Notice: mean fixation duration could be computed by total fixation duration./fixation number  
 
