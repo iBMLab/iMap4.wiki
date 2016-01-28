@@ -1,5 +1,5 @@
 ### Descriptive Statistics Report   
-Before proceeding to “Linear Mixed Model”, you can get a sense of your dataset by visualizing the descriptive statistics.  
+Before proceeding to **Linear Mixed Model**, you can get a sense of your dataset by visualizing the descriptive statistics.  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2827%29.PNG" alt="iMap4 GUI23" />  
 
 For each of the categorical condition, *i*Map4 output the mean fixation map for each level. Descriptive statistics for the following eye movement measurements will be plot in a histogram or boxplot:  
