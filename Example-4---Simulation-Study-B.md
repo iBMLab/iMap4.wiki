@@ -242,7 +242,7 @@ imapLMMdisplay(StatMap_c,0);
 [Posthoc]=imapLMMposthoc(StatMap_c,RawMap,LMMmap,'mean')
 ```
 
-And we can replace one of the catigorical predictor to a continous predictor while maintaining the same linear relationship (ACC2 in this case, see above). The model fitting result is highly similar:
+And we can replace one of the catigorical predictor to a continous predictor while maintaining the same linear relationship (_ACC2_ in this case, see above). The model fitting result is highly similar:
 
 ```
 %% LMM 2
