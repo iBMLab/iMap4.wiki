@@ -47,8 +47,9 @@ end
 xlabel('Rating');
 ylabel('Response');
 ```
-16 different linear relationship is introduced on a 4 by 4 grid:
+16 different linear relationship is introduced on a 4 by 4 grid:  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/exp3%20(1).png" alt="example3-1" />  
+
 The x-axis shows the Z-scored rating and the y-axis shows the expected number of fixations. The slope between y and x are the same within each column ([1, 0.4, -0.2, -0.8] respectively), while the correlation rho is the same within each row ([0.9, 0.6, 0.3, 0] respectively). Postive slope indicates rating and fixation number is postively correlated on that location, vice versa.
 
 We then generate the Single-trial Rating response for all the subject (matrix **Xall**) and the location specify relationship (matrix **Yall**)
