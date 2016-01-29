@@ -4,6 +4,8 @@
 **Theory**
 * [[Linear Mixed Models]]
 * [[Pixel-Wise Modeling and Spatial Clustering]]
+* [[Family-wise error rate (FWER) under H0]]
+* [[Power analysis]]
 
 **Installation**
 * [[Installation and running the GUI]]
@@ -35,10 +37,6 @@
 * [[LMMmap]]
 * [[StatMap, Posthoc and figure outputs]]
 * [[Other useful features and function]]
-
-**Type I error rate and power analysis**
-* [[Family-wise error rate (FWER) under H0]]
-* [[Power analysis]]
 
 **Future development**
 * [[Future development]]
