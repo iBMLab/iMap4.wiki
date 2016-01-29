@@ -10,6 +10,13 @@
 **Installation**
 * [[Installation and running the GUI]]
 
+**Data structures and function usage**
+* [[Core functions]]
+* [[Input Matrix]]
+* [[LMMmap]]
+* [[StatMap, Posthoc and figure outputs]]
+* [[Other useful features and function]]
+
 **Example 1**
 * [[Background of Example 1]]
 * [[Using the GUI (1): Import Data and label columns]]
@@ -30,13 +37,6 @@
 
 **Example 4**
 * [[Example 4 - Simulation Study B]]
-
-**Data structures and function usage**
-* [[Core functions]]
-* [[Input Matrix]]
-* [[LMMmap]]
-* [[StatMap, Posthoc and figure outputs]]
-* [[Other useful features and function]]
 
 **Future development**
 * [[Future development]]
