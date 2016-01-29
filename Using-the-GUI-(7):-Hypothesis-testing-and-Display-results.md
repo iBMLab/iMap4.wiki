@@ -42,7 +42,7 @@ Save the result
 And you can plot the result after control for multiple comparison problem! Below is the new result with a different colormap. As you can see below the result after MCC, many small significant areas are actually false positive (Type I error).  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2850%29.PNG" alt="iMap4 GUI46" />  
 
-The resulting statistic values and masks are in Matlab Structure format: StatMap (before MCC) or StatMap_c (after MCC). They are saved in the same directory with LMMmap, while the figures are saved under a new folder in .eps format. If a background file is included in display option, the same statistic map will be displayed overlaying on top of the background file.  
+The resulting statistic values and masks are in Matlab Structure format: [StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap%2C-Posthoc-and-figure-outputs#statmap) (before MCC) or [StatMap_c](https://github.com/iBMLab/iMap4/wiki/StatMap%2C-Posthoc-and-figure-outputs#statmap) (after MCC). They are saved in the same directory with [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), while the figures are saved under a new folder in .eps format. If a background file is included in display option, the same statistic map will be displayed overlaying on top of the background file.  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2851%29.PNG" alt="iMap4 GUI47" />  
 
 
@@ -63,7 +63,7 @@ Essentially, linear contrast performs the hypothesis testing of
   
       H0 ∶ c × β = h  vs.  H1 ∶ c × β ≠ h
   
-In the example shown above, the c = [1 0 0 0 -1 0] and h = [0]. If you had selected an unbalance contrast (for example c = [1 0 0 0 -1 -1]), iMap 4 will balances the contrast vector before continue (change the original c into c1 = [2 0 0 0 -1 -1]).  
+In the example shown above, the c = [1 0 0 0 -1 0] and h = [0]. If you had selected an unbalance contrast (for example c = [1 0 0 0 -1 -1]), *i*Map 4 will balances the contrast vector before continue (change the original c into c1 = [2 0 0 0 -1 -1]).  
 
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2853%29.PNG" alt="iMap4 GUI49" />  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2854%29.PNG" alt="iMap4 GUI50" />  
@@ -85,7 +85,7 @@ In all the above cases, you have the option to visualize the distribution of the
 
 ***
 ### Display Saved StatMap or StatMap_c
-Once the StatMap or StatMap_c has been saved, you can visualize it again by loading them directly.  
+Once the [StatMap](https://github.com/iBMLab/iMap4/wiki/StatMap%2C-Posthoc-and-figure-outputs#statmap) or [StatMap_c](https://github.com/iBMLab/iMap4/wiki/StatMap%2C-Posthoc-and-figure-outputs#statmap) has been saved, you can visualize it again by loading them directly.  
 
 Select **StatMap** from below:
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2860%29.PNG" alt="iMap4 GUI56" />  
