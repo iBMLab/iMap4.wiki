@@ -1,14 +1,12 @@
 **Intro**
 * [[Overview]]
+* [[Installation and running the GUI]]
 
 **Theory**
 * [[Linear Mixed Models]]
 * [[Pixel-Wise Modeling and Spatial Clustering]]
 * [[Family-wise error rate (FWER) under H0]]
 * [[Power analysis]]
-
-**Installation**
-* [[Installation and running the GUI]]
 
 **Data structures and function usage**
 * [[Core functions]]
