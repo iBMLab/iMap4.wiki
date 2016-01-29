@@ -51,7 +51,7 @@ ylabel('Response');
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/exp3%20(1).png" alt="example3-1" />  
 Postive slope indicates rating and fixation number is postively correlated on that location, vice versa.
 
-We then generate the Single-trial Rating response for all the subject (matrix $Xall$) and the location specify relationship (matrix $Yall$)
+We then generate the Single-trial Rating response for all the subject (matrix **Xall**) and the location specify relationship (matrix **Yall**)
 
 ```
 %% create data sample - all subject
