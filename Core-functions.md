@@ -1,6 +1,6 @@
 ### Model fitting  
   
-  * **imapLMM** - Core function of *i*Map4. It called Matlab class _LinearMixedModel_ from Statistics Toolbox™ (R2013b or above) to estimate the LMM function.  
+  * **imapLMM** - Core function of *i*Map4. It called Matlab class [_LinearMixedModel_](http://uk.mathworks.com/help/stats/linearmixedmodel-class.html) from Statistics Toolbox™ (R2013b or above) to estimate the LMM function.  
   
     Usage: [[LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap), lmexample] = **imapLMM**([FixMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#fixmap), [PredictorM](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#predictorm), [Mask](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#mask), opt, formula, varargin)  
       Input: 
