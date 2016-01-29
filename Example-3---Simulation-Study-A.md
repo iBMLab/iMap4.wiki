@@ -49,7 +49,7 @@ ylabel('Response');
 ```
 16 different linear relationship is introduced on a 4 by 4 grid:
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/exp3%20(1).png" alt="example3-1" />  
-Postive slope indicates rating and fixation number is postively correlated on that location, vice versa.
+The x-axis shows the Z-scored rating and the y-axis shows the expected number of fixations. The slope between y and x are the same within each column ([1, 0.4, -0.2, -0.8] respectively), while the correlation rho is the same within each row ([0.9, 0.6, 0.3, 0] respectively). Postive slope indicates rating and fixation number is postively correlated on that location, vice versa.
 
 We then generate the Single-trial Rating response for all the subject (matrix **Xall**) and the location specify relationship (matrix **Yall**)
 
@@ -144,7 +144,7 @@ imagesc(smoothpic);colorbar
 axis('square','off')
 ```
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/exp3%20(2).png" alt="example3-2" />  
-
+One realization of a random trial for one subject. The left panel shows the raw fixation location; right panel shows the smoothed fixation number map. 
 
 Similarly, we generate the smoothed fixation number maps for all subject. The result is saved in FixMap and PredictorM.   
 
@@ -245,5 +245,7 @@ imapLMMdisplay(StatMap_c,0)
 The significant regression coefficients of Rating are shown below. *i*Map4 accurately rejected the null hypothesis for most conditions when there was a significant relationship. For the most robust effect (r= 0.9), *i*Map4 accurately estimated the coefficients. It also correctly reported null result for r = 0. Moreover, *i*Map4 did not report any significant effect for the weakest relationship (slope = -0.2, r = 0.3) due to the lack of power. 
 
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/exp3%20(3).png" alt="example3-3" />  
+c) The average fixation map across all trial for the 20 subjects. d) Estimated relationship between rating and fixation number (regression coefficient). The black circles indicate statistical significance.
+
 
 You can find the simulation code [here](https://github.com/iBMLab/iMap4/blob/master/Data_Sample_with_codes/imap_DEMO_ST1.m) with some additional information.
