@@ -15,7 +15,7 @@
 * [[StatMap, Posthoc and figure outputs]]
 * [[Other useful features and function]]
 
-**Example 1**
+**Example 1 (GUI)**
 * [[Background of Example 1]]
 * [[Using the GUI (1): Import Data and label columns]]
 * [[Using the GUI (2): Parameters and Conditions]]
@@ -26,14 +26,14 @@
 * [[Using the GUI (7): Hypothesis testing and Display results]]
 * [[Using the GUI (8): Post-hoc analysis]]
 
-**Example 2**
+**Example 2 (Code)**
 * [[Background of Example 2]]
 * [[Analysis using codes: example 2]]
 
-**Example 3**
+**Example 3 (Code)**
 * [[Example 3 - Simulation Study A]]
 
-**Example 4**
+**Example 4 (Code)**
 * [[Example 4 - Simulation Study B]]
 
 **Future development**
