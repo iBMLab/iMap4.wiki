@@ -1,4 +1,4 @@
-**Intro**
+**Getting started**
 * [[Overview]]
 * [[Installation and running the GUI]]
 
