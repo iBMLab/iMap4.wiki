@@ -1,0 +1,18 @@
+Although the generation mechanism of eye movement data is still largely under debate, recent theories and applications suggest that a spatial model is the most appropriate to consider the statistical analysis of fixation especially its location distribution. For example, Barthelmé, Trukenbrod, Engbert, & Wichmann, (2013) recommend using the point process framework to inference how fixations are distributed in space. While we endorse this fruitful approach and its Bayesian nature, here we aim to resolve this problem from an opposite perspective. Instead of inferring from the spatial distribution of the fixation, we infer on each location in the search space (i.e., each pixel of within the eye tracker recordable range or each pixel in the visible stimuli). In other words, we try to answer the question:  
+
+  _“How long is this pixel being fixated (or what is the probability of this pixel to be fixated) in the function of the experimental conditions?”_.  
+
+Formally, by applying mixed models independently on each pixel, we have:  
+
+> _**Y**(s)_ = _**Xβ**(s)_ + _**Zb**(s)_ + _**ε**(s)_  
+> 
+> _for s ∈ **D** of the search space_ 
+
+The complete procedure as implemented in *i*Map4 is explained in the figure below. Eye movement data for each participant is concatenated into one input data matrix. *i*Map4 first partition the data matrix into a fixation characteristic matrix _(red box)_ and an experiment condition information matrix _(green box)_. The fixation characteristic matrix contains fixation spatial location (*x* and *y*), fixation duration, and order index of each fixation. The experiment condition matrix contains index of each subject, index of each trial/item, and different levels of each experimental condition. Fixation durations are then projected into the two-dimensional space according to their *x* and *y* coordinates at the single-trial level. *i*Map4 then smooths the fixation duration map by convoluting it with a two-dimension Gaussian Kernel function:
+
+> _Kernel_ ~ **Ν** (0 ,σ<sup>2</sup>_Ι_) , where I is a two by two identity matrix and the full width at half maximum (FWHM) of the Kernel is _1° visual angle_ as the default setting. 
+
+This step is essential to account for the spatial uncertainty of eye movement recording (both mechanical and physiological) and the sparseness of the fixation locations. The Gaussian kernel could also be replaced by other 2D spatial filters to best suit the research question. 
+
+<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%281%29.png" alt="iMap4 Procedure" />  
+_Illustration of the procedure in iMap4. The input data matrix is partitioned into eye movement matrix and predictor matrix. Fixation durations are projected into the two-dimensional space according to their x and y coordinates at the single trial level for each participant. The experimental information of each trial is also summarized in a predictor table. Subsequently, the sparse representation of the fixation duration map is smoothed by convoluting it with a two dimensions Gaussian Kernel function _Kernel_ ~ **Ν** (0 ,σ<sup>2</sup>_Ι_). After estimating the fixation bias of each condition independently for all the observers (by taking the expected values across trial within the same condition), iMap4 models the 3D smoothed fixation map (item × xSize × ySize) independently for each pixel using a LMM. The result is saved as a Matlab structure in [LMMmap](https://github.com/iBMLab/iMap4/wiki/LMMmap). iMap4 offers many parametric and non-parametric methods for hypothesis testing and multiple comparison correction._
