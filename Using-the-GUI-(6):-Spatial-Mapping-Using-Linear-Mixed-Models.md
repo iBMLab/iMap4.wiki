@@ -15,7 +15,7 @@ _PixelIntensity ~ Spotlight + Position + Spotlight:Position + (fixdur|subject)_
 
 If you would like to perform **Linear Contrast** later on, set **singlepredi** to 1. Also if your machine has access to Distributed Computing Servers you could input the cluster name in **parallelname** (*i*Map4 will connect to local cluster by default if your machine equips with parallel toolbox).  
 
-Moreover, you can specify the option for linear mixed model fitting. The input arguments accept by *i*Map4 is identical to the _LinearMixedModel_ class in Matlab. For more information please check: 
+Moreover, you can specify the option for linear mixed model fitting. The input arguments accept by *i*Map4 is identical to the [_LinearMixedModel_](http://uk.mathworks.com/help/stats/linearmixedmodel-class.html) class in Matlab. For more information please check: 
 
 http://www.mathworks.com/help/stats/fitlme.html  
 
