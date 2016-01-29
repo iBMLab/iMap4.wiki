@@ -6,7 +6,7 @@
 * [[Linear Mixed Models]]
 * [[Pixel-Wise Modeling and Spatial Clustering]]
 * [[Family-wise error rate (FWER) under H0]]
-* [[Power analysis]]
+* [[Power analysis of iMap4]]
 
 **Data structures and function usage**
 * [[Core functions]]
