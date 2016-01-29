@@ -10,7 +10,7 @@ Click **Linear Contrast** and load [LMMmap](https://github.com/iBMLab/iMap4/wiki
 
 ***
 ### Display Model Fitting
-Click **Model Fitting** to visualize the R^2, adjusted-R^2, AIC, BIC, Log-Likelihood Ratio and Deviance from the model fitting result.
+Click **Model Fitting** to visualize the R<sup>2</sup>, adjusted-R<sup>2</sup>, AIC, BIC, Log-Likelihood Ratio and Deviance from the model fitting result.
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2841%29.PNG" alt="iMap4 GUI37" />  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2842%29.PNG" alt="iMap4 GUI38" />  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2843%29.PNG" alt="iMap4 GUI39" />  
@@ -92,4 +92,3 @@ Select **StatMap** from below:
 
 or select **Display Results** from below:
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2861%29.PNG" alt="iMap4 GUI57" />  
-
