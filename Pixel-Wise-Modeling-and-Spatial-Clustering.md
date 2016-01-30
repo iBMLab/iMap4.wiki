@@ -74,7 +74,7 @@ The bootstrap clustering approach is identical to the bootstrap procedure descri
 
 It is worth noting that we implemented in *i*Map4 a high-performance algorithm to minimize the computational demands for the large amount of resampling. Model fitting in both resampling approaches makes use of Ordinary Least Squares. The inversion of the covariance matrixes is computed on the upper triangular factor of the Cholesky decomposition. Calculation of the quartic form for all pixels is optimized by constructing a sparse matrix of the inversion of the covariance matrix. More details of these algribra simplifications could be found in the imapLMMresample function in *i*Map4.  
 
-Other multiple comparison correction methods such as Bonferroni correction, False Discovery Rate (FDR), or Random Field Theory (RFT) could also be applied. A Threshold-Free Cluster Enhancement (TFCE) algorithm could also be applied on the statistical ( _**F**_ - value) maps as an option after the permutation and bootstrap clustering procedure (Smith & Nichols, 2009). 
+Other multiple comparison correction methods such as Bonferroni correction, False Discovery Rate (FDR), or Random Field Theory (RFT) could also be applied. A Threshold-Free Cluster Enhancement (TFCE) algorithm could also be applied on the statistical (_**F**_- value) maps as an option after the permutation and bootstrap clustering procedure (Smith & Nichols, 2009). 
 
 
 
