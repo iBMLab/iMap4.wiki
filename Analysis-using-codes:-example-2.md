@@ -250,7 +250,8 @@ imapLMMdisplay(StatMap_c,1,[],'parula')
 
 The result using *i*Map4:
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/example2.png" alt="example2" />  
-*i*Map4 results of Miellet et al. (2012). a) ANOVA result of the linear mixed model. b) Replication of figure 2 in Miellet et al. (2012) using linear contrast of the model coefficients. The solid black line circles the significant region for all the above figures.
+*i*Map4 results of Miellet et al. (2012). a) ANOVA result of the linear mixed model. b) Replication of figure 2 in Miellet et al. (2012) using linear contrast of the model coefficients. The solid black line circles the significant region for all the above figures.  
+
 As comparison, the original figure 2 in Miellet et al. (2012):
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/example2-orig.jpg" alt="example2-orig" />  
 
