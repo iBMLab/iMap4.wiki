@@ -8,3 +8,15 @@ This page explains the methods for estimating parameters in Matlab: Maximum like
 
 [Linear formula notation (Wilkinson Notation)](http://www.mathworks.com/help/stats/wilkinson-notation.html)  
 This page explains how to express your linear formula.
+
+
+***
+### Linear Mixed Model - a regression example:
+In a GLM setting, 
+> _y_ = **X**_β_ + _ε_  
+only _ε_ is the random effect:
+
+
+
+
+
