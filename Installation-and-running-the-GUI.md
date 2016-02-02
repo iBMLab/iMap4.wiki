@@ -8,4 +8,4 @@ iMap 4 is then installed on your Matlab software as an application. You can now 
 Launch *i*Map4 GUI simply by clicking the app or type >>iMAP in your command window
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%284%29.PNG" alt="iMap4 Installation2" />
 
-*You can click on the _?_ to open this wiki*
+_You can click on the **?** to open this wiki_
