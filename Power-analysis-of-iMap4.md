@@ -1,1 +1,1 @@
-We are currently running more follow up simulations to estimate the power of *i*Map4 under various conditions. Please stay tuned. ;-)
+We are currently running more follow up simulation studies to estimate the power of *i*Map4 under various conditions. Please stay tuned. ;-)
