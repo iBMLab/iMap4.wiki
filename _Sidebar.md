@@ -4,7 +4,7 @@
 
 **Theory**
 * [[Linear Mixed Models]]
-* [[Pixel-Wise Modeling and Spatial Clustering]]
+* [[Pixel Wise Modeling and non-parametric statistics]]
 * [[Family-wise error rate (FWER) under H0]]
 * [[Power analysis of iMap4]]
 
