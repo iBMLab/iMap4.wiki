@@ -27,7 +27,7 @@ The resulting 3D fixation matrix is then modeled in a LMM as the response variab
   
 
 ***
-### Spatial clustering
+### Non-parametric statistics using permutation and bootstrap spatial clustering
 One of the crucial assumptions of pixel-wise modeling is that all pixels are independent and identically distributed. Of course, this assumption is never satisfied neither before nor after smoothing. To ensure valid inferences on activity patterns in large 2D pixel space, we applied non-parametric statistics to resolve the biases in parameter estimation and problems arising from multiple comparisons. We developed two resampling-based statistical hypothesis testing methods for the fixed effect coefficients: a universal permutation test and a universal bootstrap clustering test. 
 
 The resampling tests on the model coefficient for fixed effects _**β**_ are operated on the fixed effect related variances. To do so, we simply removed the variance associated with the random effects from the response matrix:  
