@@ -2,4 +2,4 @@
 
 # *i*Map4 is a Matlab Toolbox for the spatial mapping of eye movement data (e.g., fixations) using Linear Mixed Model and non-parametric statistics.
 
-Welcome to the *i*Map4 wiki (previously the *i*Map4 Guidebook). Please choose your topic from the sidebar on the right.
+Welcome to the *i*Map4 wiki (previously the *i*Map4 Guidebook). Please follow the topic in the sidebar on the right.
