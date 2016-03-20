@@ -1,4 +1,4 @@
-The following features are part of iMap 4 but have not been implemented in the GUI yet:   
+The following features are part of *i*Map 4 but have not been implemented in the GUI yet:   
   
   * The display of random-effects coefficients  
   * The bootstrap confidence interval of the fixed coefficients  
@@ -7,4 +7,4 @@ The following features are part of iMap 4 but have not been implemented in the G
 The following features are still under development:   
   
   * Random-effects related statistics.  
-  * Model comparison while multiple models are tested   
+  * Model comparison of multiple fitted models
