@@ -41,4 +41,4 @@
 
 **Additional information**
 * [[References]]
-* [[Credit page]]
+* [[Credit and other information]]
