@@ -155,7 +155,7 @@ opt1.type='model';
 imapLMMdisplay(StatMap,0)
 ```
 
-After model fitting, we perform ANOVA to test the two main effects and their interactions. The code block below applied a bootstrap clustering test using cluster dense as criteria with 1000. We found a significant interaction and the main effect of Blindspot size, but not the main effect of culture (See Figure_a below). 
+After model fitting, we perform ANOVA to test the two main effects and their interactions. The code block below applied a bootstrap clustering test using cluster dense as criteria with 1000 resampling. We found a significant interaction and the main effect of Blindspot size, but not the main effect of culture (See Figure_a below). 
 
 ```
 %% plot fixed effec(anova result)
