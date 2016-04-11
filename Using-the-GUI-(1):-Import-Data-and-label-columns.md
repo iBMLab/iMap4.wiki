@@ -1,8 +1,5 @@
 You can use the GUI to prepare data inputs for Linear Mixed Modeling in iMap4.
 
-The following example is based on a subset of participants from   
-Bovet, J., Lao, J., & Caldara, R., & Raymond, M. (2016). Mapping females' bodily features of attractiveness. _Scientific Reports, 6,_ 18551; [doi: 10.1038/srep18551](http://www.nature.com/articles/srep18551)
-
 go to folder ./Data_Sample_with_codes/Data_sample_DEMO, and click **Create Fixation Matrix** on the Main window to start:  
 <img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%285%29.PNG" alt="iMap4 GUI1" />
 
