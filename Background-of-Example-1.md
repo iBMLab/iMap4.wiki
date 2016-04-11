@@ -1,6 +1,6 @@
 The following example is based on a subset of participants from   
 
-Bovet, J., Lao, J., & Caldara, R., & Raymond, M. (2016). Mapping females' bodily features of attractiveness. _Scientific Reports, 6,_ 18551; [doi: 10.1038/srep18551](http://www.nature.com/articles/srep18551)
+Bovet, J., Lao, J., Bartholomée, O., Caldara, R., & Raymond, M. (2016). Mapping female bodily features of attractiveness. Scientific Reports, 6, *18551*.[doi: 10.1038/srep18551](http://www.nature.com/articles/srep18551)
 
 In short, the example dataset consists of eye movement data from twenty male observers during a gaze-contingent study. Observers viewed computer rendered female bodies in different conditions and performed a behavioral task (i.e., subjective rating of bodily attractiveness). This is a within-subject design with two experimental manipulations: the viewing condition (three level: 2° spotlight, 4° spotlight, or natural viewing) and body orientation (two level: front view or back view). The aim of the study is to evaluate the visual information use for bodily attractiveness evaluation in the male observers. Other details of the experiment can be found in the paper.  
 
