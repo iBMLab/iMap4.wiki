@@ -92,16 +92,6 @@ TblST.groupST=nominal(TblST.groupST);
 ```
 
 ```
-%% rescale
-scale=150/mean([xSize,ySize]);
-[ySize2,xSize2]=size(imresize(ones(ySize,xSize),scale));
-fixmapMat2ST=zeros(size(TblST,1),ySize2,xSize2);
-for it=1:size(TblST,1)
-    fixmapMat2ST(it,:,:)=imresize(squeeze(fixmapMatST(it,:,:)),scale);
-end
-```
-
-```
 %% mean map
 figure('NumberTitle','off','Name','Mean fixation bias');
 race=unique(TblST.groupST);
@@ -110,7 +100,7 @@ ii=0;
 for ig=1:length(race)
     for ipp=1:length(condi)
         indxtmp=TblST.groupST==race(ig) & TblST.blinkspotST==condi(ipp);
-        TempMap=squeeze(mean(fixmapMat2ST(indxtmp,:,:),1));
+        TempMap=squeeze(mean(fixmapMatST(indxtmp,:,:),1));
         % subplot(2,4,(ig-1)*4+ipp)
         subplot(4,2,ipp*2-(2-ig))
         ii=ii+1;betanew(ii,:,:)=TempMap;
@@ -122,9 +112,9 @@ end
 %
 figure('NumberTitle','off','Name','all fixation bias');
 subplot(1,2,1)
-imagesc(squeeze(mean(fixmapMat2ST,1)));axis('equal','off')
+imagesc(squeeze(mean(fixmapMatST,1)));axis('equal','off')
 subplot(1,2,2)
-masktmpST=squeeze(mean(fixmapMat2ST,1))>.0045;
+masktmpST=squeeze(mean(fixmapMatST,1))>.0045;
 imagesc(masktmpST);axis('equal','off')
 ```
 
@@ -138,7 +128,7 @@ Only the predictor of subject was treated as random effects and the model was fi
 %% imapLMM
 tic
 opt.singlepredi=1;
-[LMMmap,lmexample]=imapLMM(fixmapMat2ST,TblST,masktmpST,opt, ...
+[LMMmap,lmexample]=imapLMM(fixmapMatST,TblST,masktmpST,opt, ...
    'PixelIntensity ~ groupST + blinkspotST +  groupST:blinkspotST + (1|sbjST)','DummyVarCoding','effect');
 toc
 ```
@@ -176,7 +166,7 @@ mccopt.tfce=0;
 % perform contrast
 [StatMap]=imapLMMcontrast(LMMmap,opt);
 % mulitple comparison correction
-[StatMap_c]=imapLMMmcc(StatMap,LMMmap,mccopt,fixmapMat2ST);
+[StatMap_c]=imapLMMmcc(StatMap,LMMmap,mccopt,fixmapMatST);
 % output figure;
 imapLMMdisplay(StatMap_c,1)
 ```
@@ -208,7 +198,7 @@ mccopt.tfce=0;
 
 % perform contrast
 [StatMap]=imapLMMcontrast(LMMmap,opt);
-[StatMap_c]=imapLMMmcc(StatMap,LMMmap,mccopt,fixmapMat2ST);
+[StatMap_c]=imapLMMmcc(StatMap,LMMmap,mccopt,fixmapMatST);
 
 % output figure;
 imapLMMdisplay(StatMap_c,1)
@@ -224,7 +214,7 @@ opt.type='predictor beta';
 opt.alpha=.05;
 opt.c={[1 0 0 0 0 0 0 0];[0 1 0 0 0 0 0 0];[0 0 1 0 0 0 0 0];[0 0 0 1 0 0 0 0];[0 0 0 0 1 0 0 0];[0 0 0 0 0 1 0 0];[0 0 0 0 0 0 1 0];[0 0 0 0 0 0 0 1]};
 opt.name={'EA-NV';'EA-2deg';'EA-5deg';'EA-8deg';'WC-NV';'WC-2deg';'WC-5deg';'WC-8deg'};
-h0=mean(fixmapMat2ST(repmat(masktmpST,[size(fixmapMat2ST,1),1,1])==1));
+h0=mean(fixmapMatST(repmat(masktmpST,[size(fixmapMatST,1),1,1])==1));
 opt.h={h0,h0,h0,h0,h0,h0,h0,h0};
 % opt.c=limo_OrthogContrasts([3,2]);
 % opt.name={'Spotlight';'Position';'Interaction'};
@@ -242,7 +232,7 @@ mccopt.tfce=0;
 
 % perform contrast
 [StatMap]=imapLMMcontrast(LMMmap,opt);
-[StatMap_c]=imapLMMmcc(StatMap,LMMmap,mccopt,fixmapMat2ST);
+[StatMap_c]=imapLMMmcc(StatMap,LMMmap,mccopt,fixmapMatST);
 
 % output figure;
 imapLMMdisplay(StatMap_c,1,[],'parula')
