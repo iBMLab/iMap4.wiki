@@ -5,7 +5,7 @@ After performing ANOVA or linear contrast, one or more masks will be generated. 
 
 If you are using the GUI, click on **Post-Hoc**.  
 Then selected the correspondent [RawMap](https://github.com/iBMLab/iMap4/wiki/Input-Matrix#rawmap):  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2862%29.PNG" alt="iMap4 GUI58" />  
+<img src="https://dl.dropboxusercontent.com/u/80320428/iMap4_guidebook_img/fig%20(62).PNG" alt="iMap4 GUI58" />  
 *Please note: in the GUI you should perform this step right after _ANOVA_ or _Linear Contrast_.*  
 
 
@@ -15,7 +15,7 @@ or simply:
   
 
 A pop-up will appear for you to select the region. You can select multiple regions and press “Enter” when finish. You can also press “Enter” without selecting anything to skip a mask. Student t-tests of the raw fixation value for all possible pair comparison of the categorical predictors within the mask will be performed.  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2863%29.PNG" alt="iMap4 GUI59" />  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fig%20%2864%29.PNG" alt="iMap4 GUI60" />  
+<img src="https://dl.dropboxusercontent.com/u/80320428/iMap4_guidebook_img/fig%20(63).PNG" alt="iMap4 GUI59" />  
+<img src="https://dl.dropboxusercontent.com/u/80320428/iMap4_guidebook_img/fig%20(64).PNG" alt="iMap4 GUI60" />  
 
 Significant contrast is shown in the last matrix.

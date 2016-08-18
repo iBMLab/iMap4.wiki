@@ -1,7 +1,7 @@
 The following code is a demonstration of the Single-Trial estimation method for *i*Map4.   
 A computer simulated data set is introduced here: a 4 x 4 grid was presented to 20 subjects for 100 trials, each trial participant gives a subjective rating (from -3 to 3 in the current case). We simulate a linear relationship between rating and fixation number on each grid with different power. *i*Map4 will then used to estimate the relationship for each grid.  
 
-```
+```octave
 %% create linear relationship sample - one subject
 p=userpath;
 addpath(genpath([ p(1:end-1) '/Apps/iMAP']));
@@ -48,13 +48,13 @@ xlabel('Rating');
 ylabel('Response');
 ```
 16 different linear relationship is introduced on a 4 by 4 grid:  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/exp3%20(1).png" alt="example3-1" />  
+<img src="https://dl.dropboxusercontent.com/u/80320428/iMap4_guidebook_img/exp3%20(1).png" alt="example3-1" />  
 
 The x-axis shows the Z-scored rating and the y-axis shows the expected number of fixations. The slope between y and x are the same within each column ([1, 0.4, -0.2, -0.8] respectively), while the correlation rho is the same within each row ([0.9, 0.6, 0.3, 0] respectively). Postive slope indicates rating and fixation number is postively correlated on that location, vice versa.
 
 We then generate the Single-trial Rating response for all the subject (matrix **Xall**) and the location specify relationship (matrix **Yall**)
 
-```
+```octave
 %% create data sample - all subject
 figure;
 
@@ -96,7 +96,7 @@ end
 
 We generate fixation matrix according to the design matrix using a Gaussian mixture model, here is the example of one subject one trial:
 
-```
+```octave
 figure;
 ip=0;
 xSize=150;
@@ -144,12 +144,12 @@ subplot(1,3,3)
 imagesc(smoothpic);colorbar
 axis('square','off')
 ```
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/exp3%20(2).png" alt="example3-2" />  
+<img src="https://dl.dropboxusercontent.com/u/80320428/iMap4_guidebook_img/exp3%20(2).png" alt="example3-2" />  
 One realization of a random trial for one subject. The left panel shows the raw fixation location; right panel shows the smoothed fixation number map. 
 
 Similarly, we generate the smoothed fixation number maps for all subject. The result is saved in FixMap and PredictorM.   
 
-```
+```octave
 Subject=zeros(Ns*n,1);
 Rating=zeros(Ns*n,1);
 fixNb=zeros(Ns*n,1);
@@ -204,7 +204,7 @@ export(ds,'File','STrate.csv','Delimiter',',');
 
 Using the core functions to fit a linear mixed model and perform statistics:
 
-```
+```octave
 %% Linear Mixed Modeling with imapLMM
 tic
 opt.singlepredi=0;
@@ -245,7 +245,7 @@ imapLMMdisplay(StatMap_c,0)
 ```
 The significant regression coefficients of Rating are shown below. *i*Map4 accurately rejected the null hypothesis for most conditions when there was a significant relationship. For the most robust effect (r= 0.9), *i*Map4 accurately estimated the coefficients. It also correctly reported null result for r = 0. Moreover, *i*Map4 did not report any significant effect for the weakest relationship (slope = -0.2, r = 0.3) due to the lack of power. 
 
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/exp3%20(3).png" alt="example3-3" />  
+<img src="https://dl.dropboxusercontent.com/u/80320428/iMap4_guidebook_img/exp3%20(3).png" alt="example3-3" />  
 c) The average fixation map across all trial for the 20 subjects. d) Estimated relationship between rating and fixation number (regression coefficient). The black circles indicate statistical significance.
 
 

@@ -2,7 +2,7 @@ We performed a validation study to access the type I error rate when applying th
 
 The validation procedure follows the steps below: we first randomly sampled without replacement a balanced number of subjects from both groups. We then ran *i*Map4 under the default setting and perform hypothesis testing on the two main effects and the interaction. To estimate the Family-wise error rate (FWER), we computed the frequency of significant output under different statistics and MCC setting.  Preliminary results based on 1000 randomizations on a sample size of n ∊ [8, 16, 32, 64] showed that with an alpha of .05, the family-wise error rates are indeed all under .05 using non-parametric statistics (see Figure 2b for permutation test, 2c & 2d for bootstrap clustering test). More simulations considering a wider range of scenarios will be required to understand fully the behavior of the proposed approaches, although cluster stats are likely to behave as in Pernet et al. (2014).  
 
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/fwer_imap4.png" alt="fwer_imap4" />  
+<img src="https://dl.dropboxusercontent.com/u/80320428/iMap4_guidebook_img/fwer_imap4.png" alt="fwer_imap4" />  
 The above figure is the validation result of the proposed resampling procedure as statistical inference.  
     a) The family-wise error rate using the uncorrected parametric p-value. All FWER are significantly above .05.  
     b) The family-wise error rate using the permutation approach (Algorithm 1).  

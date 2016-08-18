@@ -2,7 +2,7 @@ In this hypothetical experiment, two groups of subjects participated in a free v
 
 We used Gaussian mixture model in Matlab for 2D data generation:
 
-```
+```octave
 %% Generate dataset - GMM
 clear all;clc;
 p=userpath;
@@ -61,11 +61,11 @@ set(gca,'YDir','normal');
 axis('square','off')
 ```
 The above code showed an example of one subject one trial.  
-<img src="https://googledrive.com/host/0B4hqny0xipjackNISldHTEprSms/figs/exp4%20(1).png" alt="example4-1" />  
+<img src="https://dl.dropboxusercontent.com/u/80320428/iMap4_guidebook_img/exp4%20(1).png" alt="example4-1" />  
 
 Genearte a dataset:   
 
-```
+```octave
 %% Dataset generation
 Ns=10;
 Group={'CN','PA'};% control group and patient group
@@ -170,7 +170,7 @@ end
 
 We can format the matrix and save them:
 
-```
+```octave
 table_header2 = [{'FixNum'},{'sumFixDur'},{'meanFixDur'},{'totalPathLength'},...
     {'meanPathLength'},{'Grp'},{'ACC'},{'Sbj'},{'Trial'},{'ACC2'}];
 DescriptvM1 = [table_header2;num2cell(descriptemp)];
@@ -196,13 +196,13 @@ save(strcat('./Mask_single_trial_scaled'),'Mask','-v7.3');
 
 Descriptive result can be display quite easily:   
 
-``` 
+```octave 
 descriptive_part(DescriptvM,FixMap)  
 ```
 
 Running the core functions for model fitting and hypothesis testing:
 
-```
+```octave
 %% LMM
 tic
 opt.singlepredi=1;
@@ -244,7 +244,7 @@ imapLMMdisplay(StatMap_c,0);
 
 And we can replace one of the catigorical predictor to a continous predictor while maintaining the same linear relationship (_ACC2_ in this case, see above). The model fitting result is highly similar:
 
-```
+```octave
 %% LMM 2
 tic
 opt.singlepredi=1;
